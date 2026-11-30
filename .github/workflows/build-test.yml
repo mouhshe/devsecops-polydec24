@@ -29,5 +29,7 @@ jobs:
         run: npm audit
 
       - name: SAST
+        if: ${{ !cancelled() }}
         uses: bearer/bearer-action@v2
+        
   
