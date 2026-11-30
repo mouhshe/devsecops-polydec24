@@ -27,4 +27,7 @@ jobs:
 
       - name: SCA
         run: npm audit
+
+      - name: SAST
+        uses: bearer/bearer-action@v2
   
