@@ -24,4 +24,7 @@ jobs:
 
       - name: Tests
         run: npm test
+
+      - name: SCA
+        run: npm audit
   
